@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and credentials
+*.pem
+*.key
+credentials.json
+token
+*.token
+*.secret
+
+# Local config with potential secrets
+config/
+_config/
+*.config.js
+*.config.ts
+
+# Environment files with secrets
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# npm/pip package files with versions (don't commit lock files with deps)
+# package-lock.json
+# yarn.lock
+# requirements.txt
+
+# System files
+*.log
+*.tmp
+
+# Database dumps
+*.sql
+*.dump
+
+# Private keys
+id_rsa*
+id_ed25519*
+*.ppk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.Trash-
+
+# Temp files
+tmp/
+temp/
+.cache/

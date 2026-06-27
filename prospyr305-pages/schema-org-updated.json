@@ -1,0 +1,190 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://prospyr305.com/#organization",
+      "name": "Prospyr 305",
+      "alternateName": "Prospyr Inc",
+      "url": "https://prospyr305.com",
+      "logo": "https://prospyr305.com/logo-nav.png",
+      "description": "Agentic design and engineering firm based in West Palm Beach, FL — serving clients worldwide. We build AI agent workforces, wire infrastructure, and engineer systems that make AI real for business.",
+      "foundingDate": "2026",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1645 Palm Beach Lakes Blvd, Floor 12, Suite 33",
+        "addressLocality": "West Palm Beach",
+        "addressRegion": "FL",
+        "postalCode": "33401",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "franklin@prospyr305.com",
+        "telephone": "+1-561-589-8900",
+        "contactType": "sales",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/all-lines-business-solutions-llc/",
+        "https://github.com/FranklinIV94",
+        "https://x.com/franklin_bryant94_81177",
+        "https://prospyr305.com/about",
+        "https://prospyr305.com/press"
+      ],
+      "founder": {
+        "@id": "https://prospyr305.com/#franklin-bryant"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Prospyr Inc.",
+        "url": "https://prospyr305.com"
+      },
+      "knowsAbout": [
+        "Agentic Design",
+        "AI Engineering",
+        "MCP Server Development",
+        "AI Workforce Design",
+        "AI Governance",
+        "Speed-to-Lead Automation",
+        "Professional Employer Organization AI",
+        "Fractional CFO Services",
+        "Adversarial Security Testing",
+        "Workflow Automation"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prospyr305.com/#franklin-bryant",
+      "name": "Franklin Bryant IV",
+      "jobTitle": "Founder & CEO",
+      "worksFor": {
+        "@id": "https://prospyr305.com/#organization"
+      },
+      "url": "https://prospyr305.com/about",
+      "image": "https://prospyr305.com/franklin-headshot.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/franklin-bryant-36115363/",
+        "https://github.com/FranklinIV94",
+        "https://x.com/franklin_bryant94_81177"
+      ],
+      "almaMater": {
+        "@type": "CollegeOrUniversity",
+        "name": "Florida Atlantic University"
+      },
+      "knowsAbout": [
+        "Agentic Engineering",
+        "AI Workforce Design",
+        "MCP Infrastructure",
+        "Risk Management",
+        "Claims Management",
+        "Business Automation",
+        "Fractional CFO Services"
+      ],
+      "nationality": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prospyr305.com/#website",
+      "url": "https://prospyr305.com",
+      "name": "Prospyr 305",
+      "description": "Agentic Design & Engineering Firm",
+      "publisher": {
+        "@id": "https://prospyr305.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://prospyr305.com/capabilities?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://prospyr305.com/#service",
+      "name": "Agentic Design & Engineering",
+      "provider": {
+        "@id": "https://prospyr305.com/#organization"
+      },
+      "description": "AI agent workforce design, MCP infrastructure engineering, speed-to-lead systems, adversarial security testing, and agent governance consulting.",
+      "serviceType": "AI Consulting",
+      "areaServed": [
+        "US",
+        {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 26.7153,
+            "longitude": -80.0534
+          },
+          "geoRadius": "80467 m"
+        },
+        {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 26.7153,
+            "longitude": -80.0534
+          },
+          "geoRadius": "40075000 m"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Agent Workforce Design",
+              "description": "AI agent teams with specialized roles, persistent memory, and human gates — operational staff that never sleep."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Speed-to-Lead System",
+              "description": "AI agents watching every channel. 21x more likely to qualify a lead when you respond in under 5 minutes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MCP Infrastructure",
+              "description": "MCP servers with 5-tier safety. Agents get scoped access to business systems. API keys never leave the server."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AIIO Assessment",
+              "description": "Agentic Infrastructure & Investment Optimization — score your AI readiness across 12 dimensions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Adversarial Security Testing",
+              "description": "RAMPART adversarial testing. 5-tier MCP safety. Deterministic action gates that make attacks structurally impossible."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Production Sites & Applications",
+              "description": "Full-stack web applications built with AI-accelerated development. Deployed on AWS with CloudFront, Lambda, and S3."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
